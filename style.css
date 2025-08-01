@@ -1,8 +1,10 @@
 body {
+  background-color: #fafafa;
+  background-image: radial-gradient(#ccc 1px, transparent 1px);
+  background-size: 20px 20px;
   font-family: Arial, sans-serif;
   text-align: center;
   padding: 30px;
-  background: #f0f8ff;
 }
 
 .mood-buttons button {
