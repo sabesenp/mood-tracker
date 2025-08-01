@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 30px;
+  background: #f0f8ff;
+}
+
+.mood-buttons button {
+  font-size: 1.5em;
+  margin: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+#mood-table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+#mood-table th, #mood-table td {
+  border: 1px solid #aaa;
+  padding: 10px;
+}
+
+#clear {
+  margin-top: 20px;
+  background: crimson;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
